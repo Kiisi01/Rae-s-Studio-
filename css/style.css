@@ -1,3 +1,4 @@
+
 /* GENERAL STYLING */
 
 * {
@@ -8,28 +9,31 @@
 
 body {
     font-family: Georgia, serif;
-    background-color: #FFFFFF;
-    color: #FFC5D3;
+    background-color: #FFF0F5;
+    color: #4A2635;
 }
 
 /* HEADER */
 
 header {
-    background-color: #111810;
+    background-color: #F8C8D8;
     text-align: center;
     padding: 35px 20px;
+    color: #000000;
 }
 
 header h1 {
     font-size: 30px;
     letter-spacing: 5px;
     font-weight: normal;
+    color: #000000;
 }
 
 header p {
     margin-top: 10px;
     font-size: 13px;
     letter-spacing: 2px;
+    color: #000000;
 }
 
 /* SIDEBAR */
@@ -40,7 +44,7 @@ header p {
     position: fixed;
     left: 0;
     top: 0;
-    background-color: #D8C2AE;
+    background-color: #F4B6CB;
     padding: 40px 20px;
     display: flex;
     flex-direction: column;
@@ -48,7 +52,7 @@ header p {
 }
 
 .sidebar a {
-    color: #49382E;
+    color: #000000;
     text-decoration: none;
     font-size: 15px;
     transition: 0.3s;
@@ -79,6 +83,7 @@ main {
 .hero h2 {
     font-size: 38px;
     font-weight: normal;
+    color: #000000;
 }
 
 .hero p {
@@ -90,8 +95,8 @@ main {
 /* BOOKING BUTTON */
 
 .book-btn {
-    background-color: #80634F;
-    color: white;
+    background-color: #C65B83;
+    color: #FFFFFF;
     padding: 15px 30px;
     text-decoration: none;
     margin-top: 15px;
@@ -99,7 +104,7 @@ main {
 }
 
 .book-btn:hover {
-    background-color: #49382E;
+    background-color: #000000;
 }
 
 /* FOOTER */
@@ -109,6 +114,7 @@ footer {
     text-align: center;
     padding: 25px;
     font-size: 12px;
+    color: #000000;
 }
 
 /* MOBILE RESPONSIVENESS */
@@ -141,5 +147,6 @@ footer {
     footer {
         margin-left: 0;
     }
-}
+        }
+
     
