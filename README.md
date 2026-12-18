@@ -28,4 +28,4 @@ Website Features
 - Nail design gallery
 - Contact information
 
-Rae's Studio — Beauty in Every Detail.
+Rae's Studio 
